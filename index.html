@@ -395,13 +395,83 @@
             .timeline-dot { left: 20px; }
             .inquiry-box .question { font-size: 1.1rem; }
             .crop-grid { grid-template-columns: 1fr 1fr; }
+            .page-section { padding: 40px 0 50px; }
+            .hero { padding: 60px 0 40px; }
+            .chart-container .bar-chart { height: 220px; }
         }
-        @media (max-width: 520px) {
-            .crop-grid { grid-template-columns: 1fr; }
-            .stats-row { grid-template-columns: 1fr 1fr; }
-            .flip-grid { grid-template-columns: 1fr 1fr; }
-            .nav-brand { font-size: 0.85rem; }
+        @media (max-width: 640px) {
+            .container { padding: 0 16px; }
+            .inquiry-box { padding: 20px 20px; }
+            .inquiry-box .question { font-size: 1rem; }
+            .activity-box { padding: 20px 20px; }
+            .page-section { padding: 32px 0 40px; }
+            .hero { padding: 50px 0 32px; }
+            .hero h1 { font-size: 1.5rem; }
+            .hero .subtitle { font-size: 0.95rem; }
+            .stat-card { padding: 16px 12px; }
+            .stat-card .stat-number { font-size: 1.6rem; }
+            .chart-container { padding: 16px; }
+            .chart-container .bar-chart { height: 180px; gap: 6px; padding: 0 4px; }
+            .chart-container .bar { max-width: 50px; }
+            .chart-container .bar .bar-value { font-size: 0.65rem; top: -22px; }
+            .chart-container .bar-label { font-size: 0.65rem; }
+            .timeline-content { padding: 12px 14px; }
+            .timeline-content .year { font-size: 1rem; }
+            .timeline-content p { font-size: 0.82rem; }
+            .quiz-question { padding: 14px 16px; }
+            .flip-card { height: 150px; }
+            .nav-brand { font-size: 0.8rem; }
             .nav-brand small { display: none; }
+            .section-header { margin-bottom: 24px; }
+            h3 { font-size: 1.1rem; }
+            .crop-card .card-body { padding: 12px 14px; }
+            .crop-card .card-img { height: 140px; }
+            .stats-row { gap: 12px; }
+            .crop-grid { gap: 16px; }
+            .media-row { gap: 16px; }
+        }
+        @media (max-width: 480px) {
+            .container { padding: 0 12px; }
+            .stats-row { grid-template-columns: 1fr; }
+            .flip-grid { grid-template-columns: 1fr; }
+            .crop-grid { grid-template-columns: 1fr; }
+            h1 { font-size: 1.4rem; }
+            h2 { font-size: 1.2rem; }
+            .hero h1 { font-size: 1.3rem; }
+            .hero .subtitle { font-size: 0.9rem; }
+            .inquiry-box { padding: 16px 16px; margin: 24px 0 0; }
+            .activity-box { padding: 16px 16px; }
+            .activity-box ol, .activity-box ul { margin: 8px 0 8px 16px; }
+            .activity-box li { font-size: 0.9rem; }
+            .timeline-content { width: calc(100% - 44px); margin-left: 44px; padding: 10px 12px; }
+            .timeline-content .year { font-size: 0.9rem; }
+            .timeline-content p { font-size: 0.78rem; }
+            .timeline::before { left: 16px; }
+            .timeline-dot { left: 16px; width: 16px; height: 16px; }
+            .back-link { font-size: 0.9rem; }
+            .nav-brand { font-size: 0.75rem; }
+            .nav-links a { font-size: 0.72rem; padding: 10px 16px; }
+            .nav-toggle { font-size: 1.2rem; padding: 4px 10px; }
+            .page-section { padding: 24px 0 32px; }
+            main { padding-top: 60px; }
+            .hero { padding: 40px 0 24px; }
+            .chart-container .bar-chart { height: 150px; gap: 4px; }
+            .chart-container .bar { max-width: 40px; }
+            .chart-container .bar .bar-value { font-size: 0.6rem; top: -18px; }
+            .chart-container .bar-label { font-size: 0.6rem; }
+            .stat-card .stat-number { font-size: 1.4rem; }
+            .stat-card .stat-label { font-size: 0.78rem; }
+            .quiz-question { padding: 10px 12px; font-size: 0.9rem; }
+            .flip-card { height: 130px; }
+            .flip-card-front { font-size: 0.85rem; }
+            .flip-card-back { font-size: 0.78rem; }
+            .crop-card .card-body p { font-size: 0.85rem !important; }
+            .crop-card .card-img { height: 110px; }
+            .back-to-top { width: 40px; height: 40px; font-size: 1.1rem; bottom: 16px; right: 16px; }
+            p { font-size: 0.92rem; }
+            .media-caption { font-size: 0.78rem; }
+            details { padding: 12px 14px; }
+            details table, details th, details td { font-size: 0.72rem; }
         }
 
         /* ===== PRINT ===== */
@@ -469,14 +539,6 @@
 
         <section class="page-section" style="padding-top:40px;">
             <div class="container">
-
-                <!-- Video Placeholder -->
-                <div style="text-align:center; margin: 20px 0 40px;">
-                    <div style="background: #1a1a2e; border-radius: var(--radius); padding: 60px 24px; color: rgba(255,255,255,0.6); max-width: 640px; margin: 0 auto; box-shadow: var(--shadow);">
-                        <div style="font-size:3rem; margin-bottom:12px;">&#9654;</div>
-                        <p style="font-size:0.9rem; margin:0;"><strong>Video Placeholder:</strong> Embed an introductory documentary or educational video about the Transatlantic Slave Trade (e.g., from YouTube). Recommended: "The Atlantic Slave Trade: Crash Course World History" or a South African educational channel.</p>
-                    </div>
-                </div>
 
                 <!-- Timeline -->
                 <h2 style="text-align:center;">Timeline of Important Events</h2>
@@ -584,6 +646,7 @@
                 <details style="margin:32px auto; max-width:700px; background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 16px 20px;">
                     <summary style="font-weight:600; cursor:pointer; color:var(--primary-light);">&#128214; Image Source Reference &mdash; Click to expand</summary>
                     <p style="font-size:0.85rem; color:var(--text-light); margin:12px 0 8px;">The images used in this website are local files from the project folder. Below is the mapping between the requested image filenames and the actual files used:</p>
+                    <div style="overflow-x:auto;">
                     <table style="width:100%; border-collapse:collapse; font-size:0.82rem;">
                         <tr style="background:var(--primary); color:#fff;">
                             <th style="padding:6px 10px; text-align:left;">Requested Filename</th>
@@ -631,6 +694,7 @@
                             <td style="padding:6px 10px;">Page 6</td>
                         </tr>
                     </table>
+                    </div>
                     <p style="font-size:0.8rem; color:var(--text-light); margin-top:8px;">Note: Some requested filenames differ from the actual local files. The closest matching images were used.</p>
                 </details>
 
