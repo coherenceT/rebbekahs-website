@@ -1,0 +1,1395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>American Slavery and the Atlantic Slave Trade | Grade 7 Social Sciences</title>
+    <style>
+        /* ===== RESET & BASE ===== */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root {
+            --primary: #1a3a5c;
+            --primary-light: #2c5f8a;
+            --accent: #c0392b;
+            --accent-light: #e74c3c;
+            --gold: #d4a017;
+            --gold-light: #f0c040;
+            --cream: #fdf8f0;
+            --dark: #2c3e50;
+            --text: #333;
+            --text-light: #666;
+            --bg: #f5f0e8;
+            --card: #fff;
+            --shadow: 0 4px 20px rgba(0,0,0,0.1);
+            --shadow-hover: 0 8px 30px rgba(0,0,0,0.15);
+            --radius: 12px;
+            --transition: 0.3s ease;
+            --font-serif: 'Georgia', 'Times New Roman', serif;
+            --font-sans: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: var(--font-sans);
+            color: var(--text);
+            background: var(--bg);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+        a { color: var(--primary-light); text-decoration: none; transition: color var(--transition); }
+        a:hover { color: var(--accent); }
+        img { max-width: 100%; height: auto; border-radius: var(--radius); }
+        h1, h2, h3, h4 { font-family: var(--font-serif); color: var(--primary); line-height: 1.3; }
+        h1 { font-size: 2.4rem; }
+        h2 { font-size: 1.8rem; margin-bottom: 1rem; }
+        h3 { font-size: 1.3rem; margin-bottom: 0.6rem; }
+        p { margin-bottom: 1rem; }
+        strong { color: var(--dark); }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+        /* ===== SKIP NAV ===== */
+        .skip-link {
+            position: absolute; top: -100px; left: 16px; z-index: 1000;
+            background: var(--primary); color: #fff; padding: 12px 24px; border-radius: 0 0 8px 8px;
+            font-weight: 600; transition: top 0.3s;
+        }
+        .skip-link:focus { top: 0; }
+
+        /* ===== NAVIGATION ===== */
+        nav {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+            background: rgba(26,58,92,0.97); backdrop-filter: blur(12px);
+            box-shadow: 0 2px 20px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+        nav .container { display: flex; align-items: center; justify-content: space-between; padding: 0 24px; }
+        .nav-brand {
+            font-family: var(--font-serif); color: var(--gold-light);
+            font-size: 1.05rem; font-weight: 700; padding: 14px 0;
+            white-space: nowrap; letter-spacing: 0.5px;
+        }
+        .nav-brand small { display: block; font-size: 0.65rem; color: rgba(255,255,255,0.6); font-family: var(--font-sans); font-weight: 400; letter-spacing: 1px; }
+        .nav-toggle {
+            display: none; background: none; border: 2px solid rgba(255,255,255,0.3);
+            color: #fff; font-size: 1.4rem; padding: 6px 12px; border-radius: 6px;
+            cursor: pointer; transition: var(--transition);
+        }
+        .nav-toggle:hover { border-color: var(--gold-light); }
+        .nav-links { display: flex; list-style: none; gap: 2px; }
+        .nav-links a {
+            display: block; color: rgba(255,255,255,0.85); padding: 14px 12px;
+            font-size: 0.8rem; font-weight: 500; letter-spacing: 0.3px;
+            transition: all var(--transition); border-bottom: 3px solid transparent;
+            white-space: nowrap; text-transform: uppercase;
+        }
+        .nav-links a:hover, .nav-links a.active {
+            color: var(--gold-light); background: rgba(255,255,255,0.08);
+            border-bottom-color: var(--gold);
+        }
+        main { padding-top: 72px; }
+
+        /* ===== SECTION PAGES ===== */
+        .page-section {
+            padding: 60px 0 80px;
+            scroll-margin-top: 80px;
+        }
+        .page-section:nth-child(even) { background: var(--card); }
+        .page-section:nth-child(odd) { background: var(--cream); }
+
+        /* ===== HOME HERO ===== */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, #0f2640 100%);
+            color: #fff; padding: 80px 0 60px; text-align: center;
+            position: relative; overflow: hidden;
+        }
+        .hero::before {
+            content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+            background: url('data:image/svg+xml,<svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><path d="M30 5L55 30L30 55L5 30Z" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="1"/></svg>');
+            opacity: 0.5;
+        }
+        .hero h1 {
+            color: var(--gold-light); font-size: 2.6rem;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+            position: relative;
+        }
+        .hero .subtitle {
+            font-size: 1.1rem; color: rgba(255,255,255,0.85);
+            max-width: 720px; margin: 16px auto 0; line-height: 1.6;
+            position: relative;
+        }
+
+        /* ===== INQUIRY BOX ===== */
+        .inquiry-box {
+            background: linear-gradient(135deg, var(--gold) 0%, #b8860b 100%);
+            color: #fff; padding: 28px 32px; border-radius: var(--radius);
+            margin: 40px 0 0; position: relative;
+            box-shadow: 0 6px 24px rgba(212,160,23,0.3);
+        }
+        .inquiry-box h3 {
+            color: #fff; font-size: 1.1rem; text-transform: uppercase;
+            letter-spacing: 1.5px; margin-bottom: 8px;
+        }
+        .inquiry-box .question {
+            font-size: 1.3rem; font-weight: 700; font-family: var(--font-serif);
+            line-height: 1.4;
+        }
+        .inquiry-box::before {
+            content: '\2753'; font-size: 2.5rem;
+            position: absolute; top: -15px; right: 20px; opacity: 0.15;
+        }
+
+        /* ===== TIMELINE ===== */
+        .timeline {
+            position: relative; padding: 20px 0 10px; margin: 30px 0;
+        }
+        .timeline::before {
+            content: ''; position: absolute; top: 0; bottom: 0; left: 50%;
+            width: 4px; background: linear-gradient(to bottom, var(--gold), var(--primary-light), var(--accent));
+            transform: translateX(-50%); border-radius: 2px;
+        }
+        .timeline-item {
+            display: flex; align-items: center; margin-bottom: 24px;
+            position: relative;
+        }
+        .timeline-item:nth-child(odd) { flex-direction: row; }
+        .timeline-item:nth-child(even) { flex-direction: row-reverse; }
+        .timeline-content {
+            width: 42%; background: var(--card); padding: 16px 20px;
+            border-radius: var(--radius); box-shadow: var(--shadow);
+            border-left: 4px solid var(--gold);
+        }
+        .timeline-item:nth-child(even) .timeline-content { border-left: none; border-right: 4px solid var(--gold); }
+        .timeline-content .year {
+            font-family: var(--font-serif); font-size: 1.2rem; font-weight: 700;
+            color: var(--accent); display: block;
+        }
+        .timeline-content p { margin: 4px 0 0; font-size: 0.9rem; }
+        .timeline-dot {
+            position: absolute; left: 50%; transform: translateX(-50%);
+            width: 20px; height: 20px; background: var(--gold);
+            border: 4px solid var(--card); border-radius: 50%;
+            z-index: 2; box-shadow: 0 0 0 3px var(--primary);
+        }
+
+        /* ===== SECTION HEADER ===== */
+        .section-header {
+            text-align: center; margin-bottom: 40px;
+        }
+        .section-header .page-number {
+            display: inline-block; background: var(--primary);
+            color: var(--gold-light); padding: 4px 16px; border-radius: 20px;
+            font-size: 0.8rem; font-weight: 600; letter-spacing: 1px;
+            margin-bottom: 12px; text-transform: uppercase;
+        }
+        .back-link {
+            display: inline-block; margin-top: 12px;
+            color: var(--primary-light); font-weight: 500;
+        }
+        .back-link:hover { color: var(--accent); }
+
+        /* ===== CROP CARDS ===== */
+        .crop-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 24px; margin: 30px 0;
+        }
+        .crop-card {
+            background: var(--card); border-radius: var(--radius);
+            overflow: hidden; box-shadow: var(--shadow);
+            transition: transform var(--transition), box-shadow var(--transition);
+        }
+        .crop-card:hover {
+            transform: translateY(-4px); box-shadow: var(--shadow-hover);
+        }
+        .crop-card .card-img {
+            height: 180px; overflow: hidden; background: var(--primary);
+            display: flex; align-items: center; justify-content: center;
+        }
+        .crop-card .card-img img {
+            width: 100%; height: 100%; object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        .crop-card:hover .card-img img { transform: scale(1.05); }
+        .crop-card .card-body { padding: 16px 20px; }
+        .crop-card .crop-icon { font-size: 1.8rem; margin-bottom: 4px; }
+
+        /* ===== MEDIA ROW ===== */
+        .media-row {
+            display: grid; grid-template-columns: 1fr 1fr;
+            gap: 24px; margin: 24px 0; align-items: start;
+        }
+        .media-row .media-caption {
+            font-size: 0.85rem; color: var(--text-light); text-align: center;
+            margin-top: 8px; font-style: italic;
+        }
+        @media (max-width: 768px) { .media-row { grid-template-columns: 1fr; } }
+
+        /* ===== ACTIVITY BOX ===== */
+        .activity-box {
+            background: linear-gradient(135deg, #eaf6ff, #f0f8ff);
+            border: 2px solid var(--primary-light); border-radius: var(--radius);
+            padding: 28px 32px; margin: 36px 0;
+            position: relative;
+        }
+        .activity-box .activity-tag {
+            display: inline-block; background: var(--accent); color: #fff;
+            padding: 4px 16px; border-radius: 20px; font-size: 0.75rem;
+            font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+        .activity-box h3 { color: var(--primary); }
+        .activity-box ol, .activity-box ul { margin: 12px 0 12px 24px; }
+        .activity-box li { margin-bottom: 8px; line-height: 1.6; }
+
+        /* ===== INTERACTIVE ACTIVITIES (JS enhanced) ===== */
+        .quiz-question {
+            background: var(--card); border-radius: var(--radius);
+            padding: 20px 24px; margin: 16px 0;
+            box-shadow: var(--shadow); cursor: pointer;
+            transition: all var(--transition);
+            border-left: 4px solid var(--primary-light);
+        }
+        .quiz-question:hover { box-shadow: var(--shadow-hover); }
+        .quiz-question.correct {
+            border-left-color: #27ae60; background: #f0faf4;
+        }
+        .quiz-question.incorrect {
+            border-left-color: var(--accent); background: #fef0ef;
+        }
+        .quiz-question .option-label {
+            display: block; font-weight: 600; margin-bottom: 4px;
+        }
+        .quiz-question .feedback {
+            display: none; margin-top: 8px; padding: 8px 12px;
+            border-radius: 6px; font-size: 0.9rem;
+        }
+        .quiz-question.correct .feedback,
+        .quiz-question.incorrect .feedback { display: block; }
+        .quiz-question.correct .feedback { background: #d4edda; color: #155724; }
+        .quiz-question.incorrect .feedback { background: #f8d7da; color: #721c24; }
+        .quiz-question.disabled {
+            opacity: 0.5; cursor: default; pointer-events: none;
+        }
+
+        /* ===== FLIP CARDS ===== */
+        .flip-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px; margin: 24px 0;
+        }
+        .flip-card {
+            perspective: 800px; height: 180px; cursor: pointer;
+        }
+        .flip-card-inner {
+            position: relative; width: 100%; height: 100%;
+            transition: transform 0.6s ease; transform-style: preserve-3d;
+        }
+        .flip-card.flipped .flip-card-inner { transform: rotateY(180deg); }
+        .flip-card-front, .flip-card-back {
+            position: absolute; width: 100%; height: 100%;
+            backface-visibility: hidden; border-radius: var(--radius);
+            display: flex; align-items: center; justify-content: center;
+            padding: 16px; text-align: center;
+        }
+        .flip-card-front {
+            background: var(--primary); color: var(--gold-light);
+            font-weight: 700; font-size: 1rem;
+        }
+        .flip-card-back {
+            background: var(--gold-light); color: var(--primary);
+            transform: rotateY(180deg); font-size: 0.9rem;
+        }
+
+        /* ===== CHART CONTAINER ===== */
+        .chart-container {
+            background: var(--card); border-radius: var(--radius);
+            padding: 24px; box-shadow: var(--shadow); margin: 24px 0;
+        }
+        .chart-container .bar-chart {
+            display: flex; align-items: flex-end; justify-content: space-around;
+            height: 280px; padding: 0 10px; gap: 12px;
+        }
+        .chart-container .bar-group {
+            display: flex; flex-direction: column; align-items: center;
+            flex: 1; height: 100%; justify-content: flex-end;
+        }
+        .chart-container .bar {
+            width: 100%; max-width: 70px;
+            background: linear-gradient(to top, var(--primary), var(--primary-light));
+            border-radius: 6px 6px 0 0;
+            transition: height 1s ease; cursor: help;
+            position: relative;
+        }
+        .chart-container .bar:hover { opacity: 0.85; }
+        .chart-container .bar .bar-value {
+            position: absolute; top: -28px; left: 50%; transform: translateX(-50%);
+            font-size: 0.75rem; font-weight: 700; white-space: nowrap;
+            color: var(--primary);
+        }
+        .chart-container .bar-label {
+            margin-top: 8px; font-size: 0.75rem; font-weight: 600;
+            text-align: center; color: var(--text-light);
+        }
+
+        /* ===== KEY TERMS ===== */
+        .key-term {
+            background: var(--primary); color: var(--gold-light);
+            padding: 2px 8px; border-radius: 4px; font-weight: 600;
+            cursor: help; border-bottom: 2px solid var(--gold);
+        }
+
+        /* ===== INFO STATS ===== */
+        .stats-row {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px; margin: 24px 0;
+        }
+        .stat-card {
+            background: var(--card); border-radius: var(--radius);
+            padding: 24px; text-align: center; box-shadow: var(--shadow);
+            border-top: 4px solid var(--gold);
+            transition: transform var(--transition);
+        }
+        .stat-card:hover { transform: translateY(-3px); }
+        .stat-card .stat-number {
+            font-size: 2.2rem; font-weight: 700; color: var(--accent);
+            font-family: var(--font-serif);
+        }
+        .stat-card .stat-label {
+            font-size: 0.85rem; color: var(--text-light); margin-top: 4px;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: var(--primary); color: rgba(255,255,255,0.7);
+            text-align: center; padding: 32px 0; font-size: 0.85rem;
+        }
+        footer strong { color: var(--gold-light); }
+
+        /* ===== BACK TO TOP ===== */
+        .back-to-top {
+            position: fixed; bottom: 24px; right: 24px; z-index: 90;
+            width: 48px; height: 48px; border-radius: 50%;
+            background: var(--primary); color: var(--gold-light);
+            border: none; cursor: pointer; font-size: 1.3rem;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+            transition: all var(--transition);
+            opacity: 0; transform: translateY(20px);
+            pointer-events: none;
+        }
+        .back-to-top.visible { opacity: 1; transform: translateY(0); pointer-events: auto; }
+        .back-to-top:hover { background: var(--primary-light); transform: translateY(-2px); }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 860px) {
+            .nav-toggle { display: block; }
+            .nav-links {
+                display: none; flex-direction: column; position: absolute;
+                top: 100%; left: 0; right: 0; background: rgba(26,58,92,0.98);
+                padding: 8px 0; gap: 0;
+            }
+            .nav-links.open { display: flex; }
+            .nav-links a { padding: 12px 24px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+            h1 { font-size: 1.8rem; }
+            h2 { font-size: 1.4rem; }
+            .hero h1 { font-size: 1.8rem; }
+            .timeline::before { left: 20px; }
+            .timeline-item, .timeline-item:nth-child(even) { flex-direction: row; }
+            .timeline-content { width: calc(100% - 50px); margin-left: 50px; }
+            .timeline-dot { left: 20px; }
+            .inquiry-box .question { font-size: 1.1rem; }
+            .crop-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 520px) {
+            .crop-grid { grid-template-columns: 1fr; }
+            .stats-row { grid-template-columns: 1fr 1fr; }
+            .flip-grid { grid-template-columns: 1fr 1fr; }
+            .nav-brand { font-size: 0.85rem; }
+            .nav-brand small { display: none; }
+        }
+
+        /* ===== PRINT ===== */
+        @media print {
+            nav, .back-to-top { display: none; }
+            main { padding-top: 0; }
+            .page-section { padding: 20px 0; break-inside: avoid; }
+            .hero { padding: 40px 0; }
+        }
+
+        /* ===== ACCESSIBILITY ===== */
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+        :focus-visible {
+            outline: 3px solid var(--gold);
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <a class="skip-link" href="#home">Skip to main content</a>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <div class="nav-brand">Atlantic Slave Trade <small>Grade 7 Social Sciences</small></div>
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+            <ul class="nav-links">
+                <li><a href="#home" class="active" aria-current="page">Home</a></li>
+                <li><a href="#page1">1. Plants</a></li>
+                <li><a href="#page2">2. Slave Labour</a></li>
+                <li><a href="#page3">3. Capture &amp; Transport</a></li>
+                <li><a href="#page4">4. Markets</a></li>
+                <li><a href="#page5">5. Numbers</a></li>
+                <li><a href="#page6">6. Raw Materials</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <noscript>
+        <div style="background: var(--accent); color: #fff; text-align: center; padding: 16px; font-weight: 600;">
+            This educational website works best with JavaScript enabled. Please enable JavaScript for the full interactive experience including quizzes, flip cards, and animated charts.
+        </div>
+    </noscript>
+    <main>
+        <!-- ============================================================ -->
+        <!-- HOME PAGE -->
+        <!-- ============================================================ -->
+        <section id="home" class="hero" aria-label="Home page">
+            <div class="container">
+                <h1>American Slavery and the Atlantic Slave Trade</h1>
+                <p class="subtitle">Welcome to a study of the history of slavery in the American South and the Atlantic Slave Trade. Using pictures, maps, video and more, visitors will explore the impact of slavery on economies and peoples around the world.</p>
+                <div class="inquiry-box">
+                    <h3>Essential Inquiry Question</h3>
+                    <p class="question">In what ways was slavery significant for the development of the American colonies?</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="page-section" style="padding-top:40px;">
+            <div class="container">
+
+                <!-- Video Placeholder -->
+                <div style="text-align:center; margin: 20px 0 40px;">
+                    <div style="background: #1a1a2e; border-radius: var(--radius); padding: 60px 24px; color: rgba(255,255,255,0.6); max-width: 640px; margin: 0 auto; box-shadow: var(--shadow);">
+                        <div style="font-size:3rem; margin-bottom:12px;">&#9654;</div>
+                        <p style="font-size:0.9rem; margin:0;"><strong>Video Placeholder:</strong> Embed an introductory documentary or educational video about the Transatlantic Slave Trade (e.g., from YouTube). Recommended: "The Atlantic Slave Trade: Crash Course World History" or a South African educational channel.</p>
+                    </div>
+                </div>
+
+                <!-- Timeline -->
+                <h2 style="text-align:center;">Timeline of Important Events</h2>
+                <p style="text-align:center; color:var(--text-light); max-width:600px; margin:0 auto 20px;">Explore the key moments across four centuries of the Transatlantic Slave Trade</p>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="year">1441</span>
+                            <p>Portuguese sailors capture the first African captives from the West African coast, beginning the European slave trade.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="year">1518</span>
+                            <p>First enslaved Africans are transported directly from Africa to the Spanish colonies in the Americas.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="year">1619</span>
+                            <p>First enslaved Africans arrive in the English colony of Virginia (Jamestown), marking the beginning of slavery in what would become the United States.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="year">1700s</span>
+                            <p>The peak century of the Transatlantic Slave Trade. Over 6 million Africans are forcibly transported across the Atlantic.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="year">1807</span>
+                            <p>Britain and the United States abolish the international slave trade (though slavery itself continues for decades).</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="year">1833</span>
+                            <p>The Slavery Abolition Act ends slavery in most of the British Empire.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="year">1865</span>
+                            <p>The 13th Amendment to the U.S. Constitution formally abolishes slavery in the United States after the Civil War.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation cards -->
+                <h2 style="text-align:center; margin-top:40px;">Explore the Pages</h2>
+                <div class="crop-grid" style="margin-top:20px;">
+                    <a href="#page1" class="crop-card" style="text-decoration:none; color:inherit;">
+                        <div class="card-body" style="text-align:center;">
+                            <div class="crop-icon">&#127793;</div>
+                            <h3 style="font-size:1rem;">Page 1</h3>
+                            <p style="font-size:0.85rem; margin:0;">Plantations &mdash; Tobacco, Rice, Sugar Cane &amp; Cotton</p>
+                        </div>
+                    </a>
+                    <a href="#page2" class="crop-card" style="text-decoration:none; color:inherit;">
+                        <div class="card-body" style="text-align:center;">
+                            <div class="crop-icon">&#128176;</div>
+                            <h3 style="font-size:1rem;">Page 2</h3>
+                            <p style="font-size:0.85rem; margin:0;">Reasons for Using Slave Labour</p>
+                        </div>
+                    </a>
+                    <a href="#page3" class="crop-card" style="text-decoration:none; color:inherit;">
+                        <div class="card-body" style="text-align:center;">
+                            <div class="crop-icon">&#9973;</div>
+                            <h3 style="font-size:1rem;">Page 3</h3>
+                            <p style="font-size:0.85rem; margin:0;">Capture, Sale &amp; Transport from West Africa</p>
+                        </div>
+                    </a>
+                    <a href="#page4" class="crop-card" style="text-decoration:none; color:inherit;">
+                        <div class="card-body" style="text-align:center;">
+                            <div class="crop-icon">&#9878;</div>
+                            <h3 style="font-size:1rem;">Page 4</h3>
+                            <p style="font-size:0.85rem; margin:0;">Slave Markets</p>
+                        </div>
+                    </a>
+                    <a href="#page5" class="crop-card" style="text-decoration:none; color:inherit;">
+                        <div class="card-body" style="text-align:center;">
+                            <div class="crop-icon">&#128202;</div>
+                            <h3 style="font-size:1rem;">Page 5</h3>
+                            <p style="font-size:0.85rem; margin:0;">Numbers of Slaves Taken to America</p>
+                        </div>
+                    </a>
+                    <a href="#page6" class="crop-card" style="text-decoration:none; color:inherit;">
+                        <div class="card-body" style="text-align:center;">
+                            <div class="crop-icon">&#128666;</div>
+                            <h3 style="font-size:1rem;">Page 6</h3>
+                            <p style="font-size:0.85rem; margin:0;">What Happened to the Raw Materials?</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Image Mapping Reference -->
+                <details style="margin:32px auto; max-width:700px; background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 16px 20px;">
+                    <summary style="font-weight:600; cursor:pointer; color:var(--primary-light);">&#128214; Image Source Reference &mdash; Click to expand</summary>
+                    <p style="font-size:0.85rem; color:var(--text-light); margin:12px 0 8px;">The images used in this website are local files from the project folder. Below is the mapping between the requested image filenames and the actual files used:</p>
+                    <table style="width:100%; border-collapse:collapse; font-size:0.82rem;">
+                        <tr style="background:var(--primary); color:#fff;">
+                            <th style="padding:6px 10px; text-align:left;">Requested Filename</th>
+                            <th style="padding:6px 10px; text-align:left;">Actual File Used</th>
+                            <th style="padding:6px 10px; text-align:left;">Page(s)</th>
+                        </tr>
+                        <tr style="border-bottom:1px solid #ddd;">
+                            <td style="padding:6px 10px;"><code>tobacco_field.jpg</code></td>
+                            <td style="padding:6px 10px;"><code>slavespickingleaves.jpg</code></td>
+                            <td style="padding:6px 10px;">Page 1 &mdash; Tobacco</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid #ddd;">
+                            <td style="padding:6px 10px;"><code>rice_cultivation.jpg</code></td>
+                            <td style="padding:6px 10px;"><code>slavesworking.jpg</code></td>
+                            <td style="padding:6px 10px;">Page 1 &mdash; Rice</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid #ddd;">
+                            <td style="padding:6px 10px;"><code>sugar_cane_harvest.png</code></td>
+                            <td style="padding:6px 10px;"><code>slaves wrking.jpg</code></td>
+                            <td style="padding:6px 10px;">Page 1 &mdash; Sugar Cane</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid #ddd;">
+                            <td style="padding:6px 10px;"><code>cotton_plantation.jpg</code></td>
+                            <td style="padding:6px 10px;"><code>slaves picking cotton.jpg</code></td>
+                            <td style="padding:6px 10px;">Page 1 &mdash; Cotton</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid #ddd;">
+                            <td style="padding:6px 10px;"><code>middle_passage_map.png</code></td>
+                            <td style="padding:6px 10px;"><code>slave trade routes.jpg</code></td>
+                            <td style="padding:6px 10px;">Page 3</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid #ddd;">
+                            <td style="padding:6px 10px;"><code>slave_ship_diagram.jpg</code></td>
+                            <td style="padding:6px 10px;"><code>ship for slaves.jpg</code></td>
+                            <td style="padding:6px 10px;">Page 3</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid #ddd;">
+                            <td style="padding:6px 10px;"><code>slave_market_notice.png</code></td>
+                            <td style="padding:6px 10px;"><code>slvaes for sale poster.jpg</code></td>
+                            <td style="padding:6px 10px;">Page 4</td>
+                        </tr>
+                        <tr>
+                            <td style="padding:6px 10px;"><code>triangular_trade_route.png</code></td>
+                            <td style="padding:6px 10px;"><code>triangular trade routes.jpg</code></td>
+                            <td style="padding:6px 10px;">Page 6</td>
+                        </tr>
+                    </table>
+                    <p style="font-size:0.8rem; color:var(--text-light); margin-top:8px;">Note: Some requested filenames differ from the actual local files. The closest matching images were used.</p>
+                </details>
+
+                <a href="/" onclick="event.preventDefault(); document.getElementById('page1').scrollIntoView({behavior:'smooth'});" class="back-link" style="display:block; text-align:center; margin-top:20px; font-size:1.1rem;">Begin Learning &rarr;</a>
+            </div>
+        </section>
+
+        <!-- ============================================================ -->
+        <!-- PAGE 1: PLANTATIONS -->
+        <!-- ============================================================ -->
+        <section id="page1" class="page-section" aria-label="Page 1: Plantations">
+            <div class="container">
+                <div class="section-header">
+                    <div class="page-number">Page 1 of 6</div>
+                    <h2>Plantations &mdash; Tobacco, Rice, Sugar Cane &amp; Cotton</h2>
+                    <p style="color:var(--text-light); max-width:650px; margin: 0 auto;">Plantations were massive commercial farms that grew crops for profit. They were the backbone of the colonial economy &mdash; and they relied entirely on the forced labour of enslaved people.</p>
+                </div>
+
+                <p>A <strong>plantation</strong> was not just a farm. It was a large estate, often covering hundreds or even thousands of acres, where a single cash crop was grown to be sold for profit in markets far away. These crops were called <strong>"cash crops"</strong> because they were grown to make money, not just to feed the people on the plantation.</p>
+                <p>By the 1700s, plantations stretched across the American South, the Caribbean Islands, and parts of South America. The four most important cash crops were <strong>tobacco, rice, sugar cane, and cotton</strong>. Each required huge numbers of workers to plant, tend, and harvest. European colonists turned to the <strong>enslavement of Africans</strong> to meet this demand.</p>
+
+                <div class="crop-grid">
+                    <!-- Tobacco -->
+                    <div class="crop-card">
+                        <div class="card-img">
+                            <img src="slavespickingleaves.jpg" alt="Enslaved workers in a tobacco field" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <div class="crop-icon">&#127811;</div>
+                            <h3>Tobacco</h3>
+                            <p style="font-size:0.9rem;">Tobacco was the first major cash crop of the American colonies. Grown mainly in <strong>Virginia and Maryland</strong>, it was highly profitable in Europe where smoking had become fashionable. Tobacco plants required constant care &mdash; from planting seedlings to removing worms by hand &mdash; meaning workers toiled in the fields year-round. By the 1700s, tobacco was the most valuable export from the American colonies.</p>
+                        </div>
+                    </div>
+
+                    <!-- Rice -->
+                    <div class="crop-card">
+                        <div class="card-img">
+                            <img src="slavesworking.jpg" alt="Enslaved workers in rice cultivation fields" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <div class="crop-icon">&#127806;</div>
+                            <h3>Rice</h3>
+                            <p style="font-size:0.9rem;">Rice was grown in the swampy coastal regions of <strong>South Carolina and Georgia</strong>. It was back-breaking work: enslaved people stood in water for hours under the hot sun, planting and weeding the crop. Many enslaved Africans brought <strong>knowledge of rice cultivation</strong> from West Africa, where rice had been grown for centuries. Despite this expertise, they were forced to work under brutal conditions with little rest.</p>
+                        </div>
+                    </div>
+
+                    <!-- Sugar Cane -->
+                    <div class="crop-card">
+                        <div class="card-img">
+                            <img src="slaves wrking.jpg" alt="Enslaved workers harvesting sugar cane" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <div class="crop-icon">&#127790;</div>
+                            <h3>Sugar Cane</h3>
+                            <p style="font-size:0.9rem;">Sugar cane was the most <strong>profitable but most brutal</strong> of all plantation crops. Grown in the <strong>Caribbean islands</strong> (Barbados, Jamaica, Haiti) and parts of South America, sugar required harvesting during the hottest months and processing immediately in dangerous mills. The combination of intense heat, sharp cane knives, and heavy machinery led to terrible injuries. The demand for sugar in Europe drove the slave trade to its peak.</p>
+                        </div>
+                    </div>
+
+                    <!-- Cotton -->
+                    <div class="crop-card">
+                        <div class="card-img">
+                            <img src="slaves picking cotton.jpg" alt="Enslaved workers picking cotton in the American South" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <div class="crop-icon">&#127788;</div>
+                            <h3>Cotton</h3>
+                            <p style="font-size:0.9rem;">After the invention of the <strong>cotton gin</strong> in 1793, cotton became the most important crop in the American South. The cotton gin made it faster to remove seeds from cotton fibres, but it also <strong>increased the demand for enslaved labour</strong> to grow more cotton. Huge plantations spread across Georgia, Alabama, Mississippi, and Louisiana. Enslaved people would pick cotton from dawn to dusk, filling heavy sacks as they moved down long rows under the scorching sun.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Inquiry Activity -->
+                <div class="activity-box">
+                    <div class="activity-tag">Learner Activity &mdash; Inquiry Challenge</div>
+                    <h3>Match the Crop to the Region &amp; Conditions</h3>
+                    <p>Read the four crop descriptions above and think like a historian. Answer the following questions in your notebook or discuss with a partner:</p>
+                    <ol>
+                        <li><strong>Which crop</strong> required workers to stand in swampy water for hours, and in which <strong>American colonies</strong> was it grown?</li>
+                        <li><strong>Why do you think</strong> sugar cane plantations were considered the most brutal? Identify at least <strong>three</strong> reasons from the text.</li>
+                        <li><strong>Think critically:</strong> In the tobacco section, it says work was needed "year-round." What does that tell you about the lives of enslaved people on a tobacco plantation? How much rest or freedom do you think they had?</li>
+                        <li><strong>Historical reasoning:</strong> How did the invention of the cotton gin actually <strong>increase</strong> rather than decrease the number of enslaved people in the American South? This seems like a puzzle &mdash; explain the logic.</li>
+                    </ol>
+                    <p style="font-style:italic; color:var(--text-light); margin-top:12px;">Pro Tip: Look at the images provided for each crop. What do you notice about the working conditions? What details stand out to you?</p>
+                </div>
+
+                <a href="#page2" class="back-link" style="display:block; text-align:center;">Continue to Page 2: Reasons for Using Slave Labour &darr;</a>
+            </div>
+        </section>
+
+        <!-- ============================================================ -->
+        <!-- PAGE 2: REASONS FOR USING SLAVE LABOUR -->
+        <!-- ============================================================ -->
+        <section id="page2" class="page-section" aria-label="Page 2: Reasons for Using Slave Labour">
+            <div class="container">
+                <div class="section-header">
+                    <div class="page-number">Page 2 of 6</div>
+                    <h2>Reasons for Using Slave Labour</h2>
+                    <p style="color:var(--text-light); max-width:650px; margin: 0 auto;">Why did European settlers turn to enslaved Africans instead of using other forms of labour? The answer lies in <strong>economics, power, and profit</strong>.</p>
+                </div>
+
+                <h3>The Search for Cheap Labour</h3>
+                <p>When European colonists first arrived in the Americas, they needed workers to build settlements, clear land, and grow crops. At first, they tried using <strong>Indigenous peoples</strong> as forced labour. However, millions of Indigenous people died from European diseases (like smallpox and measles) to which they had no immunity. Those who survived often escaped because they knew the land well.</p>
+
+                <h3>From Indentured Servants to Enslaved Africans</h3>
+                <p>Next, colonists brought over <strong>indentured servants</strong> from Europe. These were poor people who agreed to work for a set number of years (usually 4&ndash;7) in exchange for passage to America, food, and shelter. However, indentured servants had <strong>rights</strong>. They could not be worked to death, and at the end of their contract, they were freed &mdash; and sometimes even given land. This made them a <strong>temporary and expensive</strong> solution.</p>
+                <p>Colonists needed a labour force that was:</p>
+                <ul style="margin: 8px 0 16px 24px;">
+                    <li><strong>Permanent</strong> &mdash; workers who would not gain freedom after a few years</li>
+                    <li><strong>Cheap</strong> &mdash; a one-time purchase with no ongoing wages</li>
+                    <li><strong>Controllable</strong> &mdash; people who could be kept in bondage by law and force</li>
+                    <li><strong>Renewable</strong> &mdash; children born to enslaved people would also be enslaved</li>
+                </ul>
+
+                <h3>The Calculation of Profit</h3>
+                <p>Slavery was not just a cruel choice &mdash; it was a <strong>calculated economic decision</strong>. Plantation owners calculated that buying an enslaved person was cheaper over a lifetime than paying wages to a free worker. The slave trade also created huge profits for ship owners, merchants, and investors in Europe and the Americas. An entire economy grew around the buying and selling of human beings.</p>
+
+                <div class="stats-row">
+                    <div class="stat-card">
+                        <div class="stat-number">&pound;2-3</div>
+                        <div class="stat-label">Cost of transporting an indentured servant to America (plus wages)</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">&pound;20-40</div>
+                        <div class="stat-label">Cost to purchase an enslaved person (one-time, no wages ever)</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">Wages paid to enslaved people for a lifetime of labour</div>
+                    </div>
+                </div>
+
+                <h3>Racial Ideology as Justification</h3>
+                <p>To make slavery acceptable, Europeans developed <strong>racist ideas</strong> that claimed African people were inferior and suited for forced labour. These false beliefs were taught in schools, churches, and laws. Over time, slavery became tied to skin colour &mdash; with Africans and their descendants enslaved, while white Europeans remained free. This racial division was deliberately created to <strong>divide poor white and black workers</strong> and prevent them from uniting against the wealthy plantation owners.</p>
+
+                <!-- Activity -->
+                <div class="activity-box">
+                    <div class="activity-tag">Learner Activity &mdash; Document-Based Inquiry</div>
+                    <h3>Analyze the Economic Motivations</h3>
+                    <p>Read the following adapted primary source and answer the questions below.</p>
+                    <div style="background: #fff; border-left:4px solid var(--primary); padding: 16px 20px; margin: 16px 0; font-style:italic; border-radius:0 8px 8px 0;">
+                        <p>"It is not profitable to employ free men for plantation work... The planter who buys a negro [enslaved person] purchases a worker for life. While the free labourer must be paid wages each year, the enslaved worker costs only food and clothing. The profit is clear."</p>
+                        <p style="font-style:normal; font-size:0.85rem; margin-top:8px;">&mdash; Adapted from writings of an 18th-century Caribbean plantation owner</p>
+                    </div>
+                    <ol>
+                        <li><strong>Summarize</strong> the main argument this plantation owner makes in your own words. What is his key justification for slavery?</li>
+                        <li><strong>Identify</strong> two groups of people the colonists tried using for labour <strong>before</strong> turning to enslaved Africans. Why did each group not work out for the colonists?</li>
+                        <li><strong>Critical thinking:</strong> The text says racial ideology was "deliberately created." Why would wealthy plantation owners want to divide poor white workers and enslaved black workers? What might happen if these groups united?</li>
+                        <li><strong>Empathetic reflection:</strong> Imagine you are an enslaved person working on a plantation from sunrise to sunset, while the plantation owner grows rich from your labour. Write two sentences describing how you would feel about the idea that this is "profitable" for him.</li>
+                    </ol>
+                </div>
+
+                <a href="#page3" class="back-link" style="display:block; text-align:center;">Continue to Page 3: Capture, Sale &amp; Transport &darr;</a>
+            </div>
+        </section>
+
+        <!-- ============================================================ -->
+        <!-- PAGE 3: HOW SLAVES WERE CAPTURED, SOLD, AND TRANSPORTED -->
+        <!-- ============================================================ -->
+        <section id="page3" class="page-section" aria-label="Page 3: Capture, Sale and Transport from West Africa">
+            <div class="container">
+                <div class="section-header">
+                    <div class="page-number">Page 3 of 6</div>
+                    <h2>How Slaves Were Captured, Sold, and Transported from West Africa</h2>
+                    <p style="color:var(--text-light); max-width:650px; margin: 0 auto;">The journey from freedom to enslavement was a series of increasingly horrific experiences. This page traces that journey with historical accuracy and respect for the millions who endured it.</p>
+                </div>
+
+                <h3>Capture in West Africa</h3>
+                <p>The vast majority of enslaved people came from <strong>West Africa</strong> &mdash; the region that today includes countries like Senegal, Ghana, Nigeria, Angola, and the Ivory Coast. Africans were captured through several methods:</p>
+                <ul style="margin: 8px 0 16px 24px;">
+                    <li><strong>Warfare:</strong> European traders encouraged African kingdoms to go to war with their neighbours. The winners would sell captives to European slave traders in exchange for guns, alcohol, and textiles.</li>
+                    <li><strong>Raids:</strong> Armed groups would attack villages at night, burning homes and capturing people as they tried to flee.</li>
+                    <li><strong>Kidnapping:</strong> Individuals were sometimes kidnapped by slave raiders while travelling, farming, or fetching water.</li>
+                    <li><strong>Judicial punishment:</strong> Some African legal systems allowed people convicted of crimes to be sold into slavery.</li>
+                </ul>
+
+                <h3>The Journey to the Coast</h3>
+                <p>After capture, enslaved people were forced to march for weeks or even months to reach the coast. They were tied together with <strong>wooden yokes</strong> around their necks or ropes around their wrists. Those who could not keep up were beaten or killed. Many died from exhaustion, hunger, or disease along the way. When they reached the coast, they were held in <strong>slave dungeons</strong> &mdash; dark, cramped stone cells with little air or sanitation.</p>
+
+                <div class="media-row">
+                    <div>
+                        <img src="slave trade routes.jpg" alt="Map showing the Middle Passage route from Africa to the Americas" loading="lazy">
+                        <p class="media-caption">The Middle Passage: The journey from Africa to the Americas across the Atlantic Ocean</p>
+                    </div>
+                    <div>
+                        <img src="prisonforslaces.jpg" alt="Historical image of slave dungeons or holding cells on the West African coast" loading="lazy">
+                        <p class="media-caption">Slave dungeons &mdash; holding cells on the coast of West Africa where captives awaited the ships</p>
+                    </div>
+                </div>
+
+                <h3>The Middle Passage</h3>
+                <p>The <strong>Middle Passage</strong> was the journey across the Atlantic Ocean from Africa to the Americas. It was a nightmare of human suffering that lasted anywhere from 3 weeks to 3 months, depending on the weather and the ship.</p>
+                <p>Enslaved people were packed into the <strong>hold</strong> (cargo area) of the ship, lying on bare wooden shelves stacked so close together that they could barely move. There was not enough room to sit upright. The conditions were:</p>
+                <ul style="margin: 8px 0 16px 24px;">
+                    <li><strong>Extreme crowding:</strong> Men were chained together in pairs at the ankles and wrists. Women and children were kept in separate sections but also tightly packed.</li>
+                    <li><strong>Disease:</strong> Dysentery, smallpox, and fevers spread rapidly in the filthy, cramped conditions.</li>
+                    <li><strong>Lack of food and water:</strong> Captives received minimal rations &mdash; often just water and a small portion of rice or beans once a day.</li>
+                    <li><strong>Brutal punishment:</strong> Anyone who tried to rebel or resist was severely whipped, tortured, or thrown overboard.</li>
+                </ul>
+                <p>On average, about <strong>15-20% of captives died during the Middle Passage</strong>. Some ships lost over half of their human cargo before reaching the Americas.</p>
+
+                <div class="media-row">
+                    <div>
+                        <img src="ship for slaves.jpg" alt="Historical diagram of a slave ship showing how enslaved people were packed into the hold" loading="lazy">
+                        <p class="media-caption">Diagram of a slave ship &mdash; this is the famous "Brookes" diagram that showed how enslaved people were packed into the hold</p>
+                    </div>
+                    <div>
+                        <div class="activity-box" style="margin:0;">
+                            <div class="activity-tag">Learner Activity &mdash; Inquiry</div>
+                            <h3>Analyze the Slave Ship Diagram</h3>
+                            <p>Carefully examine the <strong>slave ship diagram</strong> to the left. This drawing was used by abolitionists to show the public the horrors of the slave trade.</p>
+                            <ol>
+                                <li><strong>Describe</strong> what you see. How many people are packed into each section? What is the spacing between the shelves?</li>
+                                <li><strong>Calculate:</strong> If each adult needed about 6 feet of length and 18 inches of width to lie down, could the people in this diagram lie flat? What does this tell you?</li>
+                                <li><strong>Infer:</strong> What health problems would arise from being packed this tightly for weeks with limited food, water, and no sanitation?</li>
+                                <li><strong>Emotional response:</strong> The diagram was published to make people feel outrage. In your own words, explain why looking at this image would have made people in the 1700s want to end the slave trade.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="#page4" class="back-link" style="display:block; text-align:center;">Continue to Page 4: Slave Markets &darr;</a>
+            </div>
+        </section>
+
+        <!-- ============================================================ -->
+        <!-- PAGE 4: SLAVE MARKETS -->
+        <!-- ============================================================ -->
+        <section id="page4" class="page-section" aria-label="Page 4: Slave Markets">
+            <div class="container">
+                <div class="section-header">
+                    <div class="page-number">Page 4 of 6</div>
+                    <h2>Slave Markets</h2>
+                    <p style="color:var(--text-light); max-width:650px; margin: 0 auto;">When the slave ships arrived in the Americas, the nightmare did not end. Survivors faced the degradation of the <strong>slave market</strong>, where human beings were inspected, priced, and sold like property.</p>
+                </div>
+
+                <h3>Arrival in the Americas</h3>
+                <p>After surviving the Middle Passage, enslaved people who were still alive were brought onto the deck of the ship. They were washed, rubbed with oil to make their skin appear healthier, and given a small amount of food. These preparations were <strong>not</strong> done out of kindness &mdash; they were done to make captives look healthier so they would sell for a higher price.</p>
+
+                <h3>The Auction Block</h3>
+                <p>Enslaved people were sold in public markets in cities like <strong>Charleston, Richmond, New Orleans, and Bridgetown</strong> (Barbados). The process was deeply dehumanizing:</p>
+                <ul style="margin: 8px 0 16px 24px;">
+                    <li><strong>Inspection:</strong> Buyers would examine enslaved people like livestock. They checked teeth, muscles, and skin. They poked and prodded to look for signs of disease or weakness.</li>
+                    <li><strong>Scrambles:</strong> Sometimes enslaved people were sold in "scrambles" &mdash; buyers would throw money at the auctioneer and then rush into a pen to grab the people they wanted.</li>
+                    <li><strong>Families torn apart:</strong> Husbands were separated from wives, and parents were separated from children. This was one of the most cruel aspects of the slave trade &mdash; families were deliberately broken up because individual family members sold for more money than a family group.</li>
+                    <li><strong>Pricing:</strong> Young, strong men sold for the highest prices because they could do the heaviest labour. Women of childbearing age also sold well because their children would become the property of the owner.</li>
+                </ul>
+
+                <div class="media-row">
+                    <div>
+                        <img src="slvaes for sale poster.jpg" alt="Historical slave market notice or poster advertising the sale of enslaved people" loading="lazy">
+                        <p class="media-caption">Slave market poster &mdash; notices like these were printed to advertise upcoming auctions of enslaved people</p>
+                    </div>
+                    <div>
+                        <img src="slaves being sold.jpg" alt="Historical image of enslaved people being sold at auction" loading="lazy">
+                        <p class="media-caption">An auction of enslaved people in the American South &mdash; families were often separated at these events</p>
+                    </div>
+                </div>
+
+                <div class="media-row" style="grid-template-columns:1fr 1fr;">
+                    <div>
+                        <img src="slaves being bid for.jpg" alt="Enslaved people on the auction block as buyers bid" loading="lazy">
+                        <p class="media-caption">Buyers inspecting and bidding on enslaved people at a public auction</p>
+                    </div>
+                    <div>
+                        <!-- Activity alongside images -->
+                        <div class="activity-box" style="margin:0;">
+                            <div class="activity-tag">Learner Activity &mdash; Source Analysis</div>
+                            <h3>Analyze the Slave Market Notice</h3>
+                            <p>Examine the <strong>slave market poster</strong> image above. This is a primary source &mdash; an actual historical document from the time of slavery.</p>
+                            <ol>
+                                <li><strong>List</strong> all the information the poster gives about the people being sold. What does it say about their ages, skills, or conditions?</li>
+                                <li><strong>Notice the language:</strong> Look at the words used to describe the enslaved people. Are they described as human beings or as products? Give an example.</li>
+                                <li><strong>Critical question:</strong> The poster says a woman is sold "with her child." Why do you think this detail was mentioned? What does this tell us about how enslaved children were valued?</li>
+                                <li><strong>Think deeper:</strong> Imagine the people listed on this poster had names, families, and life stories. What information is missing from this poster that would tell their full story as human beings?</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="#page5" class="back-link" style="display:block; text-align:center;">Continue to Page 5: Numbers of Slaves Taken to America &darr;</a>
+            </div>
+        </section>
+
+        <!-- ============================================================ -->
+        <!-- PAGE 5: NUMBERS OF SLAVES TAKEN TO AMERICA -->
+        <!-- ============================================================ -->
+        <section id="page5" class="page-section" aria-label="Page 5: Numbers of Slaves Taken to America">
+            <div class="container">
+                <div class="section-header">
+                    <div class="page-number">Page 5 of 6</div>
+                    <h2>Numbers of Slaves Taken to America</h2>
+                    <p style="color:var(--text-light); max-width:650px; margin: 0 auto;">The Transatlantic Slave Trade lasted over <strong>400 years</strong> and involved the forced migration of millions of African people. The numbers help us understand the massive scale of this tragedy.</p>
+                </div>
+
+                <h3>Total Numbers at a Glance</h3>
+                <p>Historians estimate that between <strong>12 and 15 million African people</strong> were transported across the Atlantic Ocean during the Transatlantic Slave Trade. Of these, approximately <strong>10 to 12 million</strong> survived the Middle Passage and arrived in the Americas. The remaining <strong>2 to 3 million</strong> died during the journey.</p>
+
+                <div class="stats-row">
+                    <div class="stat-card">
+                        <div class="stat-number">12.5M</div>
+                        <div class="stat-label">Estimated total Africans transported across the Atlantic</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">~10.7M</div>
+                        <div class="stat-label">Survived the Middle Passage and arrived in the Americas</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">~1.8M</div>
+                        <div class="stat-label">Died during the Middle Passage (approx. 15% mortality rate)</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">4+ Centuries</div>
+                        <div class="stat-label">Duration of the Transatlantic Slave Trade (1500s to 1860s)</div>
+                    </div>
+                </div>
+
+                <h3>By Century: When Did the Trade Peak?</h3>
+                <div class="chart-container">
+                    <p style="text-align:center; font-weight:600; margin-bottom:16px;">Number of Africans transported across the Atlantic by century</p>
+                    <div class="bar-chart" id="slaveTradeChart">
+                        <div class="bar-group">
+                            <div class="bar" style="height:35px;" title="Approximately 300,000 in the 1500s">
+                                <span class="bar-value">300K</span>
+                            </div>
+                            <span class="bar-label">1500s</span>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar" style="height:95px;" title="Approximately 1.3 million in the 1600s">
+                                <span class="bar-value">1.3M</span>
+                            </div>
+                            <span class="bar-label">1600s</span>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar" style="height:200px;" title="Approximately 6.5 million in the 1700s">
+                                <span class="bar-value">6.5M</span>
+                            </div>
+                            <span class="bar-label">1700s</span>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar" style="height:105px;" title="Approximately 2.2 million in the 1800s">
+                                <span class="bar-value">2.2M</span>
+                            </div>
+                            <span class="bar-label">1800s</span>
+                        </div>
+                    </div>
+                    <p style="text-align:center; font-size:0.85rem; color:var(--text-light); margin-top:8px;">Hover over each bar to see the exact number. Source: Slave Voyages Database</p>
+                </div>
+
+                <h3>Where Did Enslaved Africans Go?</h3>
+                <p>The majority of enslaved Africans were sent to the <strong>Caribbean and South America</strong>, not to what is now the United States. Here is the breakdown by destination:</p>
+                <ul style="margin: 8px 0 16px 24px;">
+                    <li><strong>Caribbean Islands (British, French, Spanish, Dutch):</strong> ~5 million &mdash; mainly to work on sugar plantations</li>
+                    <li><strong>South America (especially Brazil):</strong> ~4.9 million &mdash; mainly to work on sugar and coffee plantations, and in gold mines</li>
+                    <li><strong>British North America (USA):</strong> ~450,000 &mdash; only about 4% of the total</li>
+                    <li><strong>Other regions:</strong> ~300,000 &mdash; to Central America, Europe, and other islands</li>
+                </ul>
+
+                <div class="media-row">
+                    <div>
+                        <img src="estimated number of slaves chart.jpg" alt="Historical chart showing estimated numbers of enslaved people transported" loading="lazy">
+                        <p class="media-caption">Historical chart documenting the estimated numbers of enslaved people taken from various regions of Africa</p>
+                    </div>
+                    <div>
+                        <img src="map of africa with captives numbers.jpg" alt="Map of Africa showing where captives were taken from with numerical data" loading="lazy">
+                        <p class="media-caption">Map of Africa showing regions of origin and numbers of captives taken from each area</p>
+                    </div>
+                </div>
+
+                <!-- Activity -->
+                <div class="activity-box">
+                    <div class="activity-tag">Learner Activity &mdash; Data Analysis</div>
+                    <h3>Reading the Numbers: A Data Interpretation Exercise</h3>
+                    <p>Look closely at the <strong>bar chart</strong> and statistics above to answer these questions.</p>
+                    <ol>
+                        <li><strong>Which century</strong> saw the largest number of enslaved Africans transported across the Atlantic? Approximately how many people were taken during this century?</li>
+                        <li><strong>Compare:</strong> How many more people were taken in the 1700s compared to the 1600s? Show your calculation.</li>
+                        <li><strong>Surprising fact:</strong> Only about 4% of all enslaved Africans went to what is now the United States. Where did the other 96% go? Why do you think so many people were sent to the Caribbean and Brazil instead?</li>
+                        <li><strong>Think about scale:</strong> The total number of people transported (12.5 million) is larger than the population of many countries today. Name a city or country you know of that has a similar population. How does this comparison help you understand the scale of the slave trade?</li>
+                        <li><strong>Reflection:</strong> Each number in this chart represents a real person with a name, a family, and a life story. Write one sentence acknowledging what these statistics mean beyond just numbers.</li>
+                    </ol>
+                </div>
+
+                <a href="#page6" class="back-link" style="display:block; text-align:center;">Continue to Page 6: What Happened to the Raw Materials? &darr;</a>
+            </div>
+        </section>
+
+        <!-- ============================================================ -->
+        <!-- PAGE 6: WHAT HAPPENED TO THE RAW MATERIALS -->
+        <!-- ============================================================ -->
+        <section id="page6" class="page-section" aria-label="Page 6: What Happened to the Raw Materials">
+            <div class="container">
+                <div class="section-header">
+                    <div class="page-number">Page 6 of 6</div>
+                    <h2>What Happened to the Raw Materials That Slaves Produced?</h2>
+                    <p style="color:var(--text-light); max-width:650px; margin: 0 auto;">The plantation system did not exist in isolation. It was part of a vast global economic network called the <strong>Triangular Trade</strong> that connected Africa, the Americas, and Europe.</p>
+                </div>
+
+                <h3>The Triangular Trade</h3>
+                <p>The <strong>Triangular Trade</strong> describes the three-legged journey that ships made across the Atlantic, carrying different cargo on each leg. It was called "triangular" because the routes formed a rough triangle on the map.</p>
+
+                <div style="background: var(--card); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow); margin: 24px 0;">
+                    <h3 style="text-align:center;">The Three Legs of the Triangular Trade</h3>
+                    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap:20px; margin-top:16px;">
+                        <div style="border-left:4px solid var(--accent); padding: 12px 16px; background: #fef0ef; border-radius:0 8px 8px 0;">
+                            <h4 style="color:var(--accent);">Leg 1: Europe &rarr; Africa</h4>
+                            <p style="font-size:0.9rem; margin:4px 0 0;">European ships carried <strong>manufactured goods</strong> such as guns, gunpowder, textiles, alcohol, and beads. These goods were traded for enslaved Africans.</p>
+                        </div>
+                        <div style="border-left:4px solid #8e44ad; padding: 12px 16px; background: #f4ecf7; border-radius:0 8px 8px 0;">
+                            <h4 style="color:#8e44ad;">Leg 2: Africa &rarr; Americas</h4>
+                            <p style="font-size:0.9rem; margin:4px 0 0;">This was the <strong>Middle Passage</strong>. Enslaved Africans were transported across the Atlantic to be sold and forced to work on plantations.</p>
+                        </div>
+                        <div style="border-left:4px solid #27ae60; padding: 12px 16px; background: #eafaf1; border-radius:0 8px 8px 0;">
+                            <h4 style="color:#27ae60;">Leg 3: Americas &rarr; Europe</h4>
+                            <p style="font-size:0.9rem; margin:4px 0 0;">Ships returned to Europe carrying <strong>raw materials</strong> produced by enslaved labour: cotton, sugar, tobacco, rice, and indigo (a blue dye).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>What Happened to the Raw Materials?</h3>
+                <p>The raw materials produced on plantations did not stay in the Americas. They were shipped to <strong>Europe and New England</strong>, where they fuelled a growing industrial economy:</p>
+
+                <div class="crop-grid">
+                    <div class="crop-card">
+                        <div class="card-body">
+                            <div class="crop-icon">&#127788;</div>
+                            <h3>Cotton</h3>
+                            <p style="font-size:0.9rem;">Cotton was shipped to textile mills in <strong>Britain</strong> (Manchester, Liverpool) and New England. There, it was woven into cloth in factories. The Industrial Revolution in Britain was powered in large part by cotton grown by enslaved people in America.</p>
+                        </div>
+                    </div>
+                    <div class="crop-card">
+                        <div class="card-body">
+                            <div class="crop-icon">&#127790;</div>
+                            <h3>Sugar</h3>
+                            <p style="font-size:0.9rem;">Sugar was refined in European ports and sold across the continent. It became a staple in European diets &mdash; in tea, coffee, cakes, and sweets. The sugar trade created enormous wealth for port cities like Bristol, Liverpool, and Nantes.</p>
+                        </div>
+                    </div>
+                    <div class="crop-card">
+                        <div class="card-body">
+                            <div class="crop-icon">&#127811;</div>
+                            <h3>Tobacco</h3>
+                            <p style="font-size:0.9rem;">Tobacco was shipped to Europe where smoking became widely popular. Governments collected huge taxes on tobacco sales, funding their armies and governments with profits built on enslaved labour.</p>
+                        </div>
+                    </div>
+                    <div class="crop-card">
+                        <div class="card-body">
+                            <div class="crop-icon">&#127806;</div>
+                            <h3>Rice &amp; Indigo</h3>
+                            <p style="font-size:0.9rem;">Rice was sold as food across Europe and the Americas. Indigo was used to produce blue dye for the growing textile industry. Both crops created additional wealth from the labour of enslaved people.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>The Triangular Trade: A Complete Economic Loop</h3>
+                <p>The Triangular Trade created a self-reinforcing economic system:</p>
+                <ol style="margin: 8px 0 16px 24px;">
+                    <li>European guns were traded for African captives</li>
+                    <li>African captives were forced to grow raw materials in the Americas</li>
+                    <li>Raw materials were shipped to Europe to be turned into manufactured goods</li>
+                    <li>Manufactured goods (including more guns) were shipped back to Africa to trade for more captives</li>
+                    <li>The cycle continued, generating enormous profits at every stage &mdash; except for the enslaved people at the centre of it all.</li>
+                </ol>
+
+                <div class="media-row">
+                    <div>
+                        <img src="triangular trade routes.jpg" alt="Map showing the Triangular Trade routes between Europe, Africa, and the Americas" loading="lazy">
+                        <p class="media-caption">The Triangular Trade routes: Europe &rarr; Africa &rarr; Americas &rarr; Europe</p>
+                    </div>
+                    <div>
+                        <img src="slavetrade triangles.jpg" alt="Additional map showing the triangular slave trade routes" loading="lazy">
+                        <p class="media-caption">Detailed map illustrating the complex trade networks of the Atlantic slave trade</p>
+                    </div>
+                </div>
+
+                <!-- Activity -->
+                <div class="activity-box">
+                    <div class="activity-tag">Learner Activity &mdash; Mapping Challenge</div>
+                    <h3>Trace the Triangular Trade</h3>
+                    <p>Use the <strong>triangular trade route map</strong> above to complete this activity.</p>
+                    <ol>
+                        <li><strong>Identify the three regions</strong> connected by the triangular trade. Label them on your own map or list them in order.</li>
+                        <li><strong>Name what was carried</strong> on each leg of the journey:
+                            <ul>
+                                <li>From Europe to Africa:</li>
+                                <li>From Africa to the Americas:</li>
+                                <li>From the Americas to Europe:</li>
+                            </ul>
+                        </li>
+                        <li><strong>Explain</strong> how the Triangular Trade was a "self-reinforcing economic loop." What product from Europe was especially important in keeping the cycle going?</li>
+                        <li><strong>Think critically:</strong> European countries grew enormously wealthy from the Triangular Trade. What do you think happened to the economies of West African kingdoms that sold people into slavery? Did they also gain lasting wealth?</li>
+                        <li><strong>Create:</strong> Draw a simple diagram showing the Triangular Trade. Use arrows to show the direction of each leg and label the cargo carried. Include a short caption explaining how enslaved people were at the centre of this system.</li>
+                    </ol>
+                </div>
+
+                <div style="text-align:center; margin-top:40px; padding:32px; background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow);">
+                    <h2 style="color:var(--accent);">You Have Completed All 6 Pages</h2>
+                    <p style="font-size:1.1rem;">Now think back to the Essential Inquiry Question:</p>
+                    <div style="background: var(--primary); color: var(--gold-light); border-radius: var(--radius); padding: 20px; margin: 16px auto; max-width:700px; font-size:1.2rem; font-weight:700; font-family:var(--font-serif);">
+                        In what ways was slavery significant for the development of the American colonies?
+                    </div>
+                    <p style="max-width:600px; margin:16px auto 0;">Using evidence from all six pages, write a paragraph answering this question. Include specific examples from the crops, the labour system, the trade routes, and the statistics you have studied.</p>
+                    <a href="#home" class="back-link" style="display:inline-block; margin-top:16px; font-size:1rem;">&uarr; Return to Home Page</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container">
+            <p><strong>American Slavery and the Atlantic Slave Trade</strong> &mdash; Grade 7 Social Sciences</p>
+            <p>CAPS-aligned educational content for South African learners. This resource is designed to promote historical understanding, critical thinking, and empathy.</p>
+            <p style="margin-top:8px; font-size:0.8rem;">All images are historical sources used for educational purposes. Handle with sensitivity and respect.</p>
+        </div>
+    </footer>
+
+    <!-- ===== BACK TO TOP BUTTON ===== -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script>
+        (function() {
+            'use strict';
+
+            // ---- Mobile Nav Toggle ----
+            const toggle = document.querySelector('.nav-toggle');
+            const navLinks = document.querySelector('.nav-links');
+            if (toggle && navLinks) {
+                toggle.addEventListener('click', function() {
+                    const isOpen = navLinks.classList.toggle('open');
+                    toggle.setAttribute('aria-expanded', isOpen);
+                });
+                // Close nav when a link is clicked
+                navLinks.querySelectorAll('a').forEach(function(link) {
+                    link.addEventListener('click', function() {
+                        navLinks.classList.remove('open');
+                        toggle.setAttribute('aria-expanded', 'false');
+                    });
+                });
+            }
+
+            // ---- Active nav link on scroll ----
+            const sections = document.querySelectorAll('.hero, .page-section');
+            const navAnchors = document.querySelectorAll('.nav-links a');
+
+            function updateActiveNav() {
+                let currentId = '';
+                const scrollPos = window.scrollY + 100;
+                sections.forEach(function(section) {
+                    if (section.offsetTop <= scrollPos) {
+                        currentId = section.getAttribute('id');
+                    }
+                });
+                navAnchors.forEach(function(a) {
+                    a.classList.remove('active');
+                    a.removeAttribute('aria-current');
+                    if (a.getAttribute('href') === '#' + currentId) {
+                        a.classList.add('active');
+                        a.setAttribute('aria-current', 'page');
+                    }
+                });
+            }
+
+            // Throttled scroll listener
+            let ticking = false;
+            window.addEventListener('scroll', function() {
+                if (!ticking) {
+                    window.requestAnimationFrame(function() {
+                        updateActiveNav();
+                        ticking = false;
+                    });
+                    ticking = true;
+                }
+            });
+            updateActiveNav();
+
+            // ---- Back to Top Button ----
+            const backBtn = document.getElementById('backToTop');
+            if (backBtn) {
+                window.addEventListener('scroll', function() {
+                    if (window.scrollY > 400) {
+                        backBtn.classList.add('visible');
+                    } else {
+                        backBtn.classList.remove('visible');
+                    }
+                });
+                backBtn.addEventListener('click', function() {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+            }
+
+            // ---- Interactive Quiz (Match Crop to Region) ----
+            // We'll add clickable quiz cards for fun interaction
+            const quizContainer = document.querySelector('#page1 .activity-box');
+            if (quizContainer) {
+                // Add a simple interactive matching component after the activity
+                const matchDiv = document.createElement('div');
+                matchDiv.style.marginTop = '20px';
+                matchDiv.style.padding = '16px 20px';
+                matchDiv.style.background = 'var(--card)';
+                matchDiv.style.borderRadius = 'var(--radius)';
+                matchDiv.style.boxShadow = 'var(--shadow)';
+                matchDiv.innerHTML = `
+                    <p style="font-weight:600; margin-bottom:8px;">&#128161; Quick Check: Click the correct answer for each question.</p>
+                    <div id="quiz1">
+                        <p><strong>1. Which crop was grown in the swampy regions of South Carolina and Georgia?</strong></p>
+                        <div class="quiz-question" data-correct="false">
+                            <span class="option-label">A) Tobacco</span>
+                            <div class="feedback">Not quite. Tobacco was mainly grown in Virginia and Maryland.</div>
+                        </div>
+                        <div class="quiz-question" data-correct="true">
+                            <span class="option-label">B) Rice</span>
+                            <div class="feedback">Correct! Rice was grown in the coastal swamps of South Carolina and Georgia.</div>
+                        </div>
+                        <div class="quiz-question" data-correct="false">
+                            <span class="option-label">C) Cotton</span>
+                            <div class="feedback">Cotton became big later, after the cotton gin. Rice fits better here.</div>
+                        </div>
+                    </div>
+                    <div id="quiz2" style="margin-top:12px;">
+                        <p><strong>2. Which invention actually increased the demand for enslaved labour?</strong></p>
+                        <div class="quiz-question" data-correct="false">
+                            <span class="option-label">A) The steam engine</span>
+                            <div class="feedback">The steam engine was important, but it didn't directly affect cotton slavery.</div>
+                        </div>
+                        <div class="quiz-question" data-correct="true">
+                            <span class="option-label">B) The cotton gin</span>
+                            <div class="feedback">Correct! The cotton gin made cotton processing faster, which led to more cotton being planted and more enslaved workers needed.</div>
+                        </div>
+                        <div class="quiz-question" data-correct="false">
+                            <span class="option-label">C) The spinning jenny</span>
+                            <div class="feedback">The spinning jenny was used in textile mills in England, not on plantations.</div>
+                        </div>
+                    </div>
+                `;
+                quizContainer.appendChild(matchDiv);
+
+                // Add click handlers for quiz questions
+                document.querySelectorAll('.quiz-question').forEach(function(q) {
+                    q.addEventListener('click', function() {
+                        // If already answered, skip
+                        if (this.classList.contains('correct') || this.classList.contains('incorrect')) return;
+
+                        const container = this.closest('[id^="quiz"]');
+                        const clickedOpt = this;
+                        const isCorrect = clickedOpt.dataset.correct === 'true';
+
+                        // Mark all options in this group
+                        const allOptions = container.querySelectorAll('.quiz-question');
+                        allOptions.forEach(function(opt) {
+                            if (opt === clickedOpt) {
+                                if (isCorrect) {
+                                    opt.classList.add('correct');
+                                } else {
+                                    opt.classList.add('incorrect');
+                                }
+                            } else {
+                                // Disable other options
+                                opt.classList.add('disabled');
+                            }
+                        });
+                    });
+                });
+            }
+
+            // ---- Animated bar chart on scroll ----
+            // The bars are already styled, but let's add a reveal animation
+            const bars = document.querySelectorAll('.bar-chart .bar');
+            const animateBars = function() {
+                bars.forEach(function(bar) {
+                    const currentHeight = bar.style.height;
+                    bar.style.height = '0px';
+                    bar.style.transition = 'none';
+                    // Force reflow
+                    void bar.offsetHeight;
+                    bar.style.transition = 'height 1.2s ease';
+                    bar.style.height = currentHeight;
+                });
+            };
+
+            // Animate on first scroll into view
+            const chartContainer = document.querySelector('.chart-container');
+            if (chartContainer && bars.length) {
+                let animated = false;
+                const observer = new IntersectionObserver(function(entries) {
+                    entries.forEach(function(entry) {
+                        if (entry.isIntersecting && !animated) {
+                            animateBars();
+                            animated = true;
+                            observer.disconnect();
+                        }
+                    });
+                }, { threshold: 0.3 });
+                observer.observe(chartContainer);
+            }
+
+            // ---- Flip Cards for key terms fun ----
+            // Add flip cards after Page 2
+            const page2Activity = document.querySelector('#page2 .activity-box');
+            if (page2Activity) {
+                const flipSection = document.createElement('div');
+                flipSection.style.marginTop = '20px';
+                flipSection.innerHTML = `
+                    <p style="font-weight:600; margin-bottom:8px;">&#128161; Click each card to reveal the definition.</p>
+                    <div class="flip-grid">
+                        <div class="flip-card" tabindex="0" role="button" aria-label="Click to reveal definition of Indentured Servant">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">Indentured Servant</div>
+                                <div class="flip-card-back">A person who agreed to work for a set number of years (4-7) in exchange for passage to America. Unlike enslaved people, they had rights and could eventually be freed.</div>
+                            </div>
+                        </div>
+                        <div class="flip-card" tabindex="0" role="button" aria-label="Click to reveal definition of Cash Crop">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">Cash Crop</div>
+                                <div class="flip-card-back">A crop grown to be sold for profit rather than for personal use. Examples: tobacco, cotton, sugar cane, rice.</div>
+                            </div>
+                        </div>
+                        <div class="flip-card" tabindex="0" role="button" aria-label="Click to reveal definition of Triangular Trade">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">Triangular Trade</div>
+                                <div class="flip-card-back">The three-part trade route between Europe, Africa, and the Americas. European goods were traded for enslaved Africans, who were taken to the Americas to produce raw materials for Europe.</div>
+                            </div>
+                        </div>
+                        <div class="flip-card" tabindex="0" role="button" aria-label="Click to reveal definition of Middle Passage">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">Middle Passage</div>
+                                <div class="flip-card-back">The journey across the Atlantic Ocean from Africa to the Americas that enslaved Africans were forced to endure. Known for extreme overcrowding, disease, and high death rates.</div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                page2Activity.appendChild(flipSection);
+
+                // Flip card handler
+                document.querySelectorAll('.flip-card').forEach(function(card) {
+                    card.addEventListener('click', function() {
+                        this.classList.toggle('flipped');
+                    });
+                    card.addEventListener('keydown', function(e) {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            this.classList.toggle('flipped');
+                        }
+                    });
+                });
+            }
+
+            // ---- Smooth scroll for all anchor links (fallback) ----
+            document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+                anchor.addEventListener('click', function(e) {
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        e.preventDefault();
+                        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                });
+            });
+
+            console.log('American Slavery and the Atlantic Slave Trade | Educational website loaded successfully.');
+        })();
+    </script>
+</body>
+</html>
